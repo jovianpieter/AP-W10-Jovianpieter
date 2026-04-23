@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" th:href="@{/style.css}">
+    <title>Hobi Saya</title>
+</head>
+<body>
+    <div class="bagian-atas">
+        <h1 th:text="${datahobi.tampilkan()}"></h1>
+        <p>Saya suka main game karena dari dulu saya jarang main game(ada batasan). 
+            Game yang saya suka ada banyak tapi saya lebih suka yang kompetitif.
+            Dan juga Game bertipe turn base. 
+            Contoh gamenya seperti mobile legend dan juga game nya yang lain seperti Growtopia, 
+            namun sekarang sudah tidak memainkannya</p>
+    </div>
+    <div class="bagian-tengah">
+        <img src="/download.jpeg">
+    </div>
+    <div class="bagian-bawah">
+        <p>Game yang saya suka</p>
+        <table>
+            <tr>
+                <th>No</th>
+                <th>Nama Game</th>
+                <th>Tipe</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Mobile Legend</td>
+                <td>MOBA</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Honkai Star Rail</td>
+                <td>Turn Base</td>
+            </tr>
+        </table>
+        <button tombol="tombolAksi" onclick="munculkanpesan()">Klik</button>
+    </div>
+    <script>
+        function munculkanpesan(){
+            alert("hai")
+            document.getElementBytombol("tombolAksi");
+        }
+    </script>
+</body>
+</html>

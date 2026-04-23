@@ -1,0 +1,25 @@
+/* Mengatur seluruh halaman agar rapi ke tengah */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    text-align: center; 
+}
+
+/* Membatasi ukuran gambar agar tidak raksasa */
+img {
+    max-width: 600px; /* Maksimal lebarnya 600 pixel */
+    width: 100%;      /* Menyesuaikan layar jika layarnya kecil */
+    border: 2px solid #ccc;
+}
+
+/* Merapikan tabel agar di tengah dan punya garis */
+table {
+    margin: 20px auto; /* Membuat tabel berada di tengah layar */
+    border-collapse: collapse;
+    width: 80%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+}
